@@ -29,3 +29,11 @@ Izv. AN SSSR, 1983, vol. 47, no. 5, pp. 1135–1150.
 ## Author
 
 Maxim Shchukin, 2nd-year student, South Ural State University.
+## License
+
+MIT License
+
+Copyright (c) 2026 Maxim Shchukin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy...
+
