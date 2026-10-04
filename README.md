@@ -29,6 +29,9 @@ Izv. AN SSSR, 1983, vol. 47, no. 5, pp. 1135–1150.
 ## Author
 
 Maxim Shchukin, 2nd-year student, South Ural State University.
+## Data
+04.10.2026
+
 ## License
 
 MIT License
