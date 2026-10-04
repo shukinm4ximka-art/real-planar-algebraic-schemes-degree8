@@ -1,4 +1,4 @@
-# Real Schemes of Degree 8
+# Formally admissible Schemes of Degree 8
 
 Enumeration of formally admissible real schemes of nonsingular 
 plane algebraic curves of degree 8.
